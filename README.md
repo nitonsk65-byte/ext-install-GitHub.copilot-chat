@@ -1,2 +1,2 @@
 # ext-install-GitHub.copilot-chat
-Sjfeubfhxdjjkje yteb
+Sjfeubfhxdjjkje yteb gdkyrbdkgd vsjiyrolbc aowpngfjt 
